@@ -1169,7 +1169,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 <script>
 'use strict';
 (()=>{
-const MAXP=5;
+const MAXP=10;
 let plans=[], pi=0;                 // แปลนทั้งหมดของโครงการ และลำดับแปลนที่เปิดอยู่
 const undos=new WeakMap();          // ประวัติย้อนกลับแยกตามแปลน
 const planTitle=(p,i)=>String(p.title||'').trim()||'แบบแปลน '+(i+1);
